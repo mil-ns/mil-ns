@@ -19,9 +19,9 @@
 ## ⌈ Stack tecnológico ⌋
 
 <p align="center">
-  https://skillicons.dev/icons?i=python,java,js,html,css,mysql,git,github,vscode,figma&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql,git,github,vscodeme=dark
 </p>
-
+    
 <p align="center">
 ✦ Python ✦ Java ✦ JavaScript ✦ SQL ✦
 </p>
