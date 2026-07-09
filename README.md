@@ -39,10 +39,13 @@
 
 
 ## ⌈ Proyectos destacados ⌋
-
 <p align="center">
   <a href="https://github.com/mil-ns/SoporTec-ServiceDesk">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mil-ns&repo=SoporTec-ServiceDesk&theme=dark&hide_border=true&title_color=d0a4e8&icon_color=d0a4e8&text_color=ffffff&bg_color=00000000" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mil-ns&repo=SoporTec-ServiceDesk&theme=dark&hide_border=true&title_color=d0a4e8&icon_color=d0a4e8&text_color=ffffff&bg_color=00000000" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mil-ns&repo=SoporTec-ServiceDesk&theme=default&hide_border=true&title_color=b19cd9&icon_color=b19cd9&text_color=000000" />
+      <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mil-ns&repo=SoporTec-ServiceDesk&theme=dark" />
+    </picture>
   </a>
 </p>
 
@@ -50,14 +53,17 @@
 ## ⌈ Estadísticas ⌋
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mil-ns&label=Profile%20Views&color=d0a4e8&style=flat" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=mil-ns&show_icons=true&theme=dark&hide_border=true&title_color=d0a4e8&icon_color=d0a4e8&text_color=ffffff&bg_color=00000000" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=mil-ns&show_icons=true&theme=default&hide_border=true&title_color=b19cd9&icon_color=b19cd9&text_color=000000" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=mil-ns&show_icons=true&theme=dark" width="48%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mil-ns&layout=compact&theme=dark&hide_border=true&title_color=d0a4e8&text_color=ffffff&bg_color=00000000" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mil-ns&layout=compact&theme=default&hide_border=true&title_color=b19cd9&text_color=000000" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mil-ns&layout=compact&theme=dark" width="48%" />
+  </picture>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=mil-ns&show_icons=true&theme=dark&hide_border=true&title_color=d0a4e8&icon_color=d0a4e8&text_color=ffffff&bg_color=00000000" width="48%" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mil-ns&layout=compact&theme=dark&hide_border=true&title_color=d0a4e8&text_color=ffffff&bg_color=00000000" width="48%" />
-</p>
-
 
 <div align="center">
 
