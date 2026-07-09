@@ -1,10 +1,6 @@
 <div align="center">
 
-# ✦ Milene Vásquez ✦
-⌁ Estudiante de Ingeniería de Sistemas ⌁
-⋆｡°✩ IA • Datos • Desarrollo de Software ✩°｡⋆
-
-<img src="https://komarev.com/ghpvc/?username=mil-ns&label=Profile%20Views&color=d0a4e8&style=flat" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=D0A4E8&center=true&vCenter=true&width=650&lines=%E2%9C%A6+Milene+Vasquez+%E2%9C%A6;Estudiante+de+Ingenier%C3%ADa+de+Sistemas;IA+%E2%80%A2+Datos+%E2%80%A2+Desarrollo+de+Software)](https://git.io/typing-svg)
 
 </div>
 
@@ -45,14 +41,18 @@
 ## ⌈ Estadísticas ⌋
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mil-ns&show_icons=true&theme=dark&hide_border=true&title_color=d0a4e8&icon_color=d0a4e8&text_color=ffffff&bg_color=00000000" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mil-ns&layout=compact&theme=dark&hide_border=true&title_color=d0a4e8&text_color=ffffff&bg_color=00000000" width="48%" />
+  <img src="https://komarev.com/ghpvc/?username=mil-ns&label=Profile%20Views&color=d0a4e8&style=flat" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mil-ns&theme=dark&hide_border=true&background=00000000&ring=d0a4e8&fire=d0a4e8&currStreakLabel=d0a4e8" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=mil-ns&show_icons=true&theme=dark&hide_border=true&title_color=d0a4e8&icon_color=d0a4e8&text_color=ffffff&bg_color=00000000" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mil-ns&layout=compact&theme=dark&hide_border=true&title_color=d0a4e8&text_color=ffffff&bg_color=00000000" width="48%" />
 </p>
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mil-ns/mil-ns/output/github-snake-dark.svg" />
+</p>
 
 <div align="center">
 
