@@ -38,6 +38,15 @@
 </p>
 
 
+## ⌈ Proyectos destacados ⌋
+
+<p align="center">
+  <a href="https://github.com/mil-ns/SoporTec-ServiceDesk">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mil-ns&repo=SoporTec-ServiceDesk&theme=dark&hide_border=true&title_color=d0a4e8&icon_color=d0a4e8&text_color=ffffff&bg_color=00000000" />
+  </a>
+</p>
+
+
 ## ⌈ Estadísticas ⌋
 
 <p align="center">
@@ -49,10 +58,6 @@
   <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mil-ns&layout=compact&theme=dark&hide_border=true&title_color=d0a4e8&text_color=ffffff&bg_color=00000000" width="48%" />
 </p>
 
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mil-ns/mil-ns/output/github-snake-dark.svg" />
-</p>
 
 <div align="center">
 
