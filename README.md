@@ -1,16 +1,31 @@
-## Hi there 👋
+# ✦ Milene Vásquez ✦
 
-<!--
-**mil-ns/mil-ns** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+⌁ Estudiante de Ingeniería de Sistemas ⌁
 
-Here are some ideas to get you started:
+⋆｡°✩ IA • Datos • Desarrollo de Software ✩°｡⋆
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+━━━━━━━━━━━━━━━━━━━━
+
+## ⌈ Sobre mí ⌋
+
+✦ Interesada en inteligencia artificial, análisis de datos y desarrollo de software.
+
+✦ Actualmente desarrollando proyectos personales y académicos para fortalecer mis habilidades técnicas.
+
+✦ Siempre aprendiendo nuevas tecnologías.
+
+━━━━━━━━━━━━━━━━━━━━
+
+## ⌈ Stack tecnológico ⌋
+
+<p align="center">
+  https://skillicons.dev/icons?i=python,java,js,html,css,mysql,git,github,vscode,figma&theme=dark" />
+</p>
+
+<p align="center">
+✦ Python ✦ Java ✦ JavaScript ✦ SQL ✦
+</p>
+
+━━━━━━━━━━━━━━━━━━━━
+
+:: thanks for visiting ::
